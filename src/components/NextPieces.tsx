@@ -1,7 +1,7 @@
 import React from 'react';
 import { useSelector } from 'react-redux';
 import { RootState } from '../store';
-import { Piece, PIECE_DEFINITIONS, COLOR_PALETTE, BOARD_WIDTH } from '../types/game';
+import { Piece, COLOR_PALETTE } from '../types/game';
 
 const NextPieces: React.FC = () => {
   const { nextPieces } = useSelector((state: RootState) => state.game);

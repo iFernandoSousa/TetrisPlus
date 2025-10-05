@@ -1,6 +1,4 @@
 import React, { useState } from 'react';
-import { useSelector, useDispatch } from 'react-redux';
-import { RootState } from '../store';
 import { audioManager } from '../utils/audioManager';
 
 const SettingsPanel: React.FC = () => {

@@ -1,5 +1,5 @@
 import { createSlice, PayloadAction } from '@reduxjs/toolkit';
-import { GameState, Piece, Board, ColorId, PieceType, Rotation, TOTAL_ROWS, BOARD_WIDTH, BOARD_HEIGHT, HIDDEN_ROWS, PIECE_DEFINITIONS, COLOR_PALETTE } from '../types/game';
+import { GameState, Piece, Board, ColorId, PieceType, Rotation, TOTAL_ROWS, BOARD_WIDTH, HIDDEN_ROWS, PIECE_DEFINITIONS, Cell } from '../types/game';
 import { audioManager } from '../utils/audioManager';
 
 // Helper function to create empty board

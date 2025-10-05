@@ -25,7 +25,6 @@ class AudioManager {
 
   private createTone(frequency: number, duration: number, type: OscillatorType): Howl {
     // Create a simple tone using Web Audio API
-    const audioContext = new (window.AudioContext || (window as any).webkitAudioContext)();
     
     return new Howl({
       src: [this.generateToneData(frequency, duration, type)],

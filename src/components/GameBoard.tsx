@@ -9,7 +9,7 @@ const BOARD_PADDING = 2;
 
 const GameBoard: React.FC = () => {
   const canvasRef = useRef<HTMLCanvasElement>(null);
-  const gameLoopRef = useRef<number>();
+  const gameLoopRef = useRef<number | undefined>(undefined);
   const dispatch = useDispatch();
   
   const { board, activePiece, isGameOver, isPaused, halfBrokenRows } = useSelector((state: RootState) => state.game);
