@@ -3,6 +3,7 @@ import { store } from './store';
 import GameBoard from './components/GameBoard';
 import GameHUD from './components/GameHUD';
 import SettingsPanel from './components/SettingsPanel';
+import TouchControls from './components/TouchControls';
 import './App.css';
 
 function App() {
@@ -17,6 +18,7 @@ function App() {
           <GameBoard />
           <SettingsPanel />
         </main>
+        <TouchControls isVisible={true} />
       </div>
     </Provider>
   );
